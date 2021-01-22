@@ -9,6 +9,7 @@ De opkomsttijd is dus niet gerelateerd aan de start van een incident, dus bijvoo
 Figuur 1 1
 Er bestaat geen exacte opkomsttijd. Elke keer dat een eenheid uitrukt zijn er kleine verschillen waardoor er spreiding in de uitruktijd ontstaat. In figuur 1-2 is de spreiding in uitruktijd te zien voor de eerste tankautospuit van Barendrecht. Soms zijn ze heel snel als de eenheid toevallig al onderweg is, soms traag als net alle vrijwilligers ver weg zijn van de kazerne. Deze variatie bestaat ook voor de meldkamertijd en rijtijd, bijvoorbeeld door taalbarieres, een onduidelijke locatie of verkeersdrukte. Dit noemen we stochastische processen. 
 
+
 Figuur 1 2
 Voor diverse processen is het noodzakelijk om een goede schatting van de uitruktijd (en andere tijdselementen) van een eenheid te hebben. Bijvoorbeeld voor het inrichten van de operationele organisatie, het kiezen van de snelste eenheid om te alarmeren en om vooraf inzicht te geven in de verwachte dekking voor het dekkingsplan. 
 
