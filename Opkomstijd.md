@@ -13,15 +13,14 @@ Er bestaat geen exacte opkomsttijd. Elke keer dat een eenheid uitrukt zijn er kl
 ![verdeling uitruktijd](https://github.com/brandweer-nl/fdsdoc/blob/main/verdeling%20vrijwillige-01.png)
 Figuur 1 2
 
-Voor diverse processen is het noodzakelijk om een goede schatting van de uitruktijd (en andere tijdselementen) van een eenheid te hebben. Bijvoorbeeld voor het inrichten van de operationele organisatie, het kiezen van de snelste eenheid om te alarmeren en om vooraf inzicht te geven in de verwachte dekking voor het dekkingsplan. 
-
-De schatting wordt gemaakt door de mediaan te nemen van de empirische tijden. De methode en meer achtergrond over uitruktijden staat in de memo uitruktijden en de agendapost methode uitruktijd bepalen.
-
 Voor de beeldvorming zijn onderstaat de gemiddelde tijden gegeven;
 * Meldkamertijd: Gemiddeld 83 sec of 1:23 min. Bij bijvoorbeeld OMS kan dit enkele seconen zijn of juist 3 minuten vanwege de verificatietijd.
 * Uitruktijd gekazerneerde eenheid 1,5 min.
 * Uitruktijd oproep eenheid, 4,5 min.
 
-Omdat een gekazerneerde eenheid sneller uitrukt kan ze verder rijden in dezelfde opkomsttijd. De spreiding in opkomsttijd is bij oproep eenheden veel groter dan bij gekazerneerde eenheden. 
+Voor diverse processen is het noodzakelijk om een goede schatting van de uitruktijd (en andere tijdselementen) van een eenheid te hebben. Bijvoorbeeld voor het inrichten van de operationele organisatie, het kiezen van de snelste eenheid om te alarmeren en om vooraf inzicht te geven in de verwachte dekking voor het dekkingsplan. 
 
-De rijtijd wordt voorspeld met rijtijdmodellen vergelijkbaar met een routeplanner. 
+Voor details en methodes zie:
+* [[prognose meldkamertijd|prognose_meldkamertijd]]
+* [[prognose uitruktijd|prognose_uitruktijd]]
+* [[prognose rijtijd|prognose_rijtijd]]
