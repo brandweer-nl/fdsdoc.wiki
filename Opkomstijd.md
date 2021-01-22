@@ -5,7 +5,8 @@ De opkomsttijd wordt over het algemeen opgedeeld in drie delen (figuur 1-1):
 * [[Rijtijd|Rijtijd]]: naar het incident verplaatsen van de eenheid
 
 De opkomsttijd is dus niet gerelateerd aan de start van een incident, dus bijvoorbeeld het ontstaan van een brand of gaslekkage, maar vanaf het moment dat iemand 112 belt. De opkomsttijd wordt gemeten door het handmatig verzenden van statuscodes op de portofoons. 
- 
+
+![tijdselementen opkomsttijd](https://github.com/brandweer-nl/fdsdoc/blob/main/tijden-02.png)
 Figuur 1 1
 
 Er bestaat geen exacte opkomsttijd. Elke keer dat een eenheid uitrukt zijn er kleine verschillen waardoor er spreiding in de uitruktijd ontstaat. In figuur 1-2 is de spreiding in uitruktijd te zien voor de eerste tankautospuit van Barendrecht. Soms zijn ze heel snel als de eenheid toevallig al onderweg is, soms traag als net alle vrijwilligers ver weg zijn van de kazerne. Deze variatie bestaat ook voor de meldkamertijd en rijtijd, bijvoorbeeld door taalbarieres, een onduidelijke locatie of verkeersdrukte. Dit noemen we stochastische processen. 
