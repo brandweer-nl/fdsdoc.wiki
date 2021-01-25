@@ -1,0 +1,1 @@
+De meldkamertijd is eerste van drie tijdselementen die gezamenlijk de totale opkomsttijd bepalen. De meldkamertijd is de tijd die een meldkamer nodig heeft om een incidentmelding aan te nemen, triage te plegen en passende eenheden te alarmeren.
