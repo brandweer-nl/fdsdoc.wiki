@@ -22,9 +22,9 @@ Voor de beeldvorming zijn onderstaat de gemiddelde tijden gegeven;
 Voor diverse processen is het noodzakelijk om een goede schatting van de uitruktijd (en andere tijdselementen) van een eenheid te hebben. Bijvoorbeeld voor het inrichten van de operationele organisatie, het kiezen van de snelste eenheid om te alarmeren en om vooraf inzicht te geven in de verwachte dekking voor het dekkingsplan. 
 
 Voor details en methodes over het schatten van tijdselementen zie:
-* [[prognose meldkamertijd|prognose_meldkamertijd]]
-* [[prognose uitruktijd|prognose_uitruktijd]]
-* [[prognose rijtijd|prognose_rijtijd]]
+* [[prognose meldkamertijd|Prognose Meldkamertijd]]
+* [[prognose uitruktijd|Prognose Uitruktijd]]
+* [[prognose rijtijd|Prognose Rijtijd]]
 
 Voor de inrichting en uitvoering wordt het proces van de "deekings8" gebruikt. De plannen voor de inrichting worden per [Veiligheidsregio](https://nl.wikipedia.org/wiki/Veiligheidsregio) eens in de vier jaar vastgesteld in het [[dekkingsplan|Dekkingsplan]].
 
