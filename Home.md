@@ -12,7 +12,6 @@ De brandweer kent een breed werkveld. Om hier een wikipedia van te maken is een 
 * Risico
 * Incidenten
 * Risicobeheersing
-* Repressie
-> * [Dekking|Dekking]
-> * Doctrine
+* [[Repressie Dekking|Dekking]]
+* Repressie Doctrine
 * Organisatie
