@@ -1,0 +1,1 @@
+De uitruktijd is de tijd tussen de alarmering (status opdracht) van een eenheid en de uitruk naar een incident (status uitruk / GPS beweging / stop stilstand).
