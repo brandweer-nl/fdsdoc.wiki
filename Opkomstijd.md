@@ -26,5 +26,5 @@ Voor details en methodes over het schatten van tijdselementen zie:
 * [[prognose uitruktijd|Prognose Uitruktijd]]
 * [[prognose rijtijd|Prognose Rijtijd]]
 
-Voor de inrichting en uitvoering wordt het proces van de "deekings8" gebruikt. De plannen voor de inrichting worden per [Veiligheidsregio](https://nl.wikipedia.org/wiki/Veiligheidsregio) eens in de vier jaar vastgesteld in het [[dekkingsplan|Dekkingsplan]].
+
 
