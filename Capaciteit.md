@@ -1,0 +1,4 @@
+Capaciteit bestaat uit slagkracht en grootschalige en langdurige inzetten. Net als voor de factor snelheid ben je ook voor capaciteit verplicht om hier in het dekkingsplan aandacht aan te besteden. De dekking van een regio wordt immers niet alleen bepaald door de snelheid waarmee eenheden bij een incident ter plaatse kunnen zijn, maar ook door de beschikbaarheid van voldoende eenheden bij opschaling.
+
+De basisbrandweerzorg voorziet in een slagkracht tot maximaal drie tankautospuiten en één bijzonder voertuig onder leiding van een officier van dienst. Het uitgangspunt is dat een inzet met meer dan drie tankautospuiten grootschalig is. Met capaciteit hangen ook begrippen als voortzettingsvermogen en aflossing samen. Het begrip restdekking neem je op onder paraatheid, omdat het hierbij gaat om de beschikbaarheid van eenheden die bij grootschalige of langdurige inzetten tijdelijk verandert.
+
