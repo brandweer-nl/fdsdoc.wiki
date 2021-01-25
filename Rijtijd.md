@@ -1,0 +1,1 @@
+De rijtijd is de tijd tussen het vertrek vanaf de uitruklocatie tot de aankomst bij een incidentlocatie.
