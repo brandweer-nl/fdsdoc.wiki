@@ -3,6 +3,7 @@ Parate eenheden staan klaar om hulp te gaan verlenen. Soms is dit niet het geval
 **Algemene aandachtpunten**
 * Het gaat hier niet om de gelijktijdigheid van incidenten (vraag) maar om het gelijktijdig willen aanspreken van een eenheid (aanbod). 
 * Van belang is dat alle incidenten die een eenheid bezet houden hiervoor meetellen. Ondanks dat een eenheid bij een prio 2 incident staat is hij in de praktijk niet beschikbaar. 
+* Het telt ook als een eenheid is gealarmeerd en weer wordt afgemeld. De eenheid is immers even bezet en komt niet als suggestie naar voren in GMS.
 
 
 
