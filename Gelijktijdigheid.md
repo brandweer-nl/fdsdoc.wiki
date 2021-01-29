@@ -27,16 +27,12 @@ Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans 
 ***
 ### Empirisch
 
-"Simpelweg" tellen hoe vaak het voorkomt.
+"Simpelweg" tellen hoe vaak het voorkomt. Te herleiden uit de GMS registratie van de meldkamer. Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwezen eenheid al bezig is?
 
-Herleiden uit de GMS registratie. 
-Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwezen eenheid al bezig is?
 
--Onderscheid maken tussen beschikbaarheid en gelijktijdigheid.
--Lastiger bij een dynamisch systeem. Bv herbezetting.
--Welke tijden gebruik je? Van het incident of de eenheid? Wan het originele incident of de tweede?
 
-IV-log files.
+
+*KVT benadering*
 
 Verreweg de meeste veiligheidsregio’s maken (nog) gebruik van kazernevolgordetabellen (KVT) bij het inrichten en uitvoeren van brandweerzorg. Bij het inrichten wordt per voertuigtype en vak, in de regel aan de hand van “snelste eerst”, een volgorde bepaald van waarin voertuigen worden gealarmeerd. Bij het uitvoeren wordt aan de hand van benodigd voertuigtype en desbetreffende KVT het eerst beschikbare voertuig gealarmeerd. Een groot voordeel van deze werkwijze is dat het achteraf makkelijk te achterhalen is wanneer er sprake is geweest van gelijktijdigheid, zonder dat dit expliciet gemeten is.
 Om gerealiseerde gelijktijdigheid inzichtelijk te maken zijn een aantal gegevens benodigd, te weten:
@@ -49,7 +45,14 @@ Om gerealiseerde gelijktijdigheid inzichtelijk te maken zijn een aantal gegevens
 Daarnaast is het van belang te bepalen over welke periode je de gelijktijdigheid wil meten. Van belang hierbij is een niet te kleine periode te kiezen, denk aan periodes van minimaal één jaar.
 
 
+*IV-log file benadering*
+
+
+
 **Aandachtspunten**
+* Onderscheid maken tussen beschikbaarheid en gelijktijdigheid.
+* Lastiger bij een dynamisch systeem. Bv herbezetting.
+* Welke tijden gebruik je? Van het incident of de eenheid? Wan het originele incident of de tweede?
 
 **Voorbeelden**
 Dashboard gelijktijdigheid Guido
