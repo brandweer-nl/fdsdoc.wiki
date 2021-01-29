@@ -15,17 +15,16 @@ Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans 
 3. Maak een theoretische kansberekening.
 4. Maak een simulatie om de gelijktijdigheid te prognosticeren.
 
-
+***
 ### Inschatting
 
+
+
+
 ***
-
-
-
-
 ### Empirisch
 
-***
+
 
 "Simpelweg" tellen hoe vaak het voorkomt.
 
@@ -47,10 +46,10 @@ Voorbeeld Nick Flevoland
 
 
 
-
+***
 ### Kansberekening
 
-***
+
 
 
 **Aandachtspunten**
@@ -58,10 +57,12 @@ Voorbeeld Nick Flevoland
 **Voorbeelden**
 Voorbeeld HM
 
-
-### Simulatie
-
 ***
+### Simulatie
+Gelijktijdigheid komt relatief weinig voor en kent veel toevalligheid. Wat je eigenlijk zou willen 1000 jaar naspelen en dán tellen hoe vaak het voorkomt. Wat is het gemiddeld maar ook hoe erg kan het worden als je pech hebt? Het naspelen noemen we simuleren. Denk aan "simcity". Zo kan je ook vooraf een kazerne verplaatsen en te kijken wat het effect ervan is. 
+
+
+**Voorbeelden**
 Sim VRF/VRR/Nick
 Artikel Joep
 
