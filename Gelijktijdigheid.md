@@ -14,6 +14,8 @@ Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incident
 
 ## Beschrijving impact gelijktijdigheid
 
+Gelijktijdigheid kan op verschillende manieren inzichtelijk gemaakt worden. De meest toegankelijke wijze is door (in absolute aantallen) te meten hoe vaak het is voorgekomen in het verleden en, bij gelijkblijvende omgevingsfactoren, hier conclusies aan te verbinden voor de toekomst. Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in plaats van absolute aantallen, waardoor dit waarschijnlijk wat realistischer over zal komen. Voor beide opties hebben alle veiligheidsregio’s voldoende data in huis, maar de laatstgenoemde optie vereist wat meer kennis van onder andere statistiek.
+
 Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan. Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
 
 1. Maak een kwalitatieve inschatting.
