@@ -1,5 +1,7 @@
 Parate eenheden staan klaar om hulp te gaan verlenen. Soms is dit niet het geval, omdat de eenheid niet beschikbaar is (geen personeel of voertuig) óf omdat de eenheid al bezig is met hulpverlenen.
 
+![gelijktijdigheid](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid.png)
+
 Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incidenten op hetzelfde moment een beroep doen op hetzelfde beschikbare brandweermaterieel en -personeel. Gelijktijdigheid ontstaat als de meldkamer een beroep wil doen op een eenheid die reeds is ingezet. Inzicht in de kans op gelijktijdigheid is relevant voor de paraatheid. Het zegt namelijk iets over de mate waarin de brandweer erin kan voorzien dat de snelste eenheid ter plaatse komt.
 
 
