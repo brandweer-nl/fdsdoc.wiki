@@ -1,6 +1,6 @@
 Dit is de mate waarin de brandweer voldoende (gekwalificeerd) personeel en werkend materieel beschikbaar heeft om daadwerkelijk naar een incident uit te rukken en deze te bestrijden. Lukt dit niet, dan zal een eenheid van een nabijgelegen kazerne moeten worden gealarmeerd bij een melding in het desbetreffende gebied.
 
-![beschikbaarheid](images/beschikbaarheid.png)
+![beschikbaarheid](https://github.com/brandweer-nl/fdsdoc/blob/main/images/beschikbaarheid.png)
 
 #### Personeel
 
