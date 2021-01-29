@@ -1,3 +1,8 @@
+
+Paraatheid is de mate waarin de brandweer erin kan voorzien dat een aangewezen eenheid naar een incident kan uitrukken en daadwerkelijk kan optreden. In het klassieke dekkingsplan werd er vaak van uit gegaan dat een eenheid altijd paraat was. In de praktijk blijkt dit echter niet altijd het geval, bijvoorbeeld door onderhoud, personeelsgebrek bij voornamelijk vrijwilligersposten, het feit dat er gekozen is voor springbemanning of doordat een eenheid al is ingezet bij een (ander) incident. Door hier transparant over te zijn wordt inzichtelijk gemaakt waar eventuele knelpunten zich bevinden, zodat hier al vroeg op kan worden geanticipeerd of kunnen reeds genomen maatregelen van een betere context worden voorzien.
+
+
+
 Paraatheid is het gereed zijn om hulp te verlenen. Het continu klaar staan is het voornaamste werk van de brandweer. Brandweermensen zijn opgeleid, hebben een goede conditie en staan 24 uur per dag zeven dagen per week klaar. Soms op de kazerne soms zijn ze oproepbaar met een pieper. Daarnaast staat er een brandweerauto klaar met allerhande gereedschap en machines om hulp te kunnen verlenen. 
 
 De brandweer hanteert het principe van elke seconde telt. Het stelsel van brandweer kazernes zorgt ervoor dat er altijd een kazerne op een redelijke opkomsttijd ligt. Eenheden zijn echter niet altijd paraat. In dat geval komt de eenheid van de kazerne die na de niet parate eenheid het een na snelst bij het incident kan zijn. De voornaamste redenen dat een eenheid niet paraat zijn Beschikbaarheid en Gelijktijdigheid. 
