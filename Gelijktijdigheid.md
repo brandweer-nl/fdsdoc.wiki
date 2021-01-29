@@ -27,6 +27,12 @@ Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwe
 
 IV-log files.
 
+Aandachtspunten?
+
+**Voorbeelden**
+
+
+
 ### Kansberekening
 Voorbeeld HM
 
