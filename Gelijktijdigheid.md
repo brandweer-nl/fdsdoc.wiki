@@ -1,9 +1,14 @@
 Parate eenheden staan klaar om hulp te gaan verlenen. Soms is dit niet het geval, omdat de eenheid niet beschikbaar is (geen personeel of voertuig) óf omdat de eenheid al bezig is met hulpverlenen.
 
+**Algemene aandachtpunten**
+* Het gaat hier niet om de gelijktijdigheid van incidenten (vraag) maar om het gelijktijdig willen aanspreken van een eenheid (aanbod). 
+* Van belang is dat alle incidenten die een eenheid bezet houden hiervoor meetellen. Ondanks dat een eenheid bij een prio 2 incident staat is hij in de praktijk niet beschikbaar. 
+
+
+
 ## Beschrijving impact gelijktijdigheid
 
-Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan.
-Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
+Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan. Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
 
 1. Maak een kwalitatieve inschatting.
 2. Kijk empirisch naar de realisatie en extrapoleer dit.
@@ -27,13 +32,24 @@ Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwe
 
 IV-log files.
 
-Aandachtspunten?
+**Aandachtspunten**
+
+
 
 **Voorbeelden**
 
 
 
+
+
+
 ### Kansberekening
+
+
+**Aandachtspunten**
+
+
+**Voorbeelden**
 Voorbeeld HM
 
 
