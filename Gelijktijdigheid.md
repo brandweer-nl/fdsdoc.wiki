@@ -11,6 +11,9 @@ Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijd
 4. Maak een simulatie om de gelijktijdigheid te prognosticeren.
 
 
+### Inschatting
+
+
 
 ### Empirisch
 "Simpelweg" tellen hoe vaak het voorkomt.
