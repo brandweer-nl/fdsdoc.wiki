@@ -79,7 +79,7 @@ Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in
 Voorbeeld HM
 
 Voorbeeld visualisatie gelijktijdigheid op basis van kansberekening. Hier is te zien hoe vaak er een nieuw incident capaciteit vraag en welke capaciteit dan reeds is ingezet. 
-![kansberekening gelijktijdigheid almere](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid_almere.png.png)
+![kansberekening gelijktijdigheid almere](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid_almere.png)
 
 
 ***
