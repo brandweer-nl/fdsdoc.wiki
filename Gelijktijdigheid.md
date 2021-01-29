@@ -19,7 +19,7 @@ Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incident
 Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan. Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
 
 1. Maak een kwalitatieve inschatting.
-2. Kijk empirisch naar de realisatie en extrapoleer dit.
+2. Kijk [empirisch](#empirisch) naar de realisatie en extrapoleer dit.
 3. Maak een theoretische kansberekening.
 4. Maak een simulatie om de gelijktijdigheid te prognosticeren.
 
