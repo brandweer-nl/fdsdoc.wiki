@@ -14,7 +14,7 @@ Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incident
 
 ## Beschrijving impact gelijktijdigheid
 
-Gelijktijdigheid kan op verschillende manieren inzichtelijk gemaakt worden. De meest toegankelijke wijze is door (in absolute aantallen) te meten hoe vaak het is voorgekomen in het verleden en, bij gelijkblijvende omgevingsfactoren, hier conclusies aan te verbinden voor de toekomst. Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in plaats van absolute aantallen, waardoor dit waarschijnlijk wat realistischer over zal komen. Voor beide opties hebben alle veiligheidsregio’s voldoende data in huis, maar de laatstgenoemde optie vereist wat meer kennis van onder andere statistiek.
+
 
 Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan. Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
 
@@ -31,6 +31,7 @@ Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans 
 
 ***
 ### Empirisch
+Gelijktijdigheid kan op verschillende manieren inzichtelijk gemaakt worden. De meest toegankelijke wijze is door (in absolute aantallen) te meten hoe vaak het is voorgekomen in het verleden en, bij gelijkblijvende omgevingsfactoren, hier conclusies aan te verbinden voor de toekomst.
 
 "Simpelweg" tellen hoe vaak het voorkomt. Te herleiden uit de GMS registratie van de meldkamer. Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwezen eenheid al bezig is?
 
@@ -68,7 +69,7 @@ Voorbeeld Nick Flevoland
 
 ***
 ### Kansberekening
-
+Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in plaats van absolute aantallen, waardoor dit waarschijnlijk wat realistischer over zal komen. Hier worden modellen gebruikt van de werkelijkheid en niet de absolute aantallen. Dit vereist wat meer kennis van onder andere statistiek.
 
 
 
@@ -76,6 +77,10 @@ Voorbeeld Nick Flevoland
 
 **Voorbeelden**
 Voorbeeld HM
+
+Voorbeeld visualisatie gelijktijdigheid op basis van kansberekening. Hier is te zien hoe vaak er een nieuw incident capaciteit vraag en welke capaciteit dan reeds is ingezet. 
+![kansberekening gelijktijdigheid almere](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid_almere.png.png)
+
 
 ***
 ### Simulatie
