@@ -1,11 +1,14 @@
 Parate eenheden staan klaar om hulp te gaan verlenen. Soms is dit niet het geval, omdat de eenheid niet beschikbaar is (geen personeel of voertuig) óf omdat de eenheid al bezig is met hulpverlenen.
 
+Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incidenten op hetzelfde moment een beroep doen op hetzelfde beschikbare brandweermaterieel en -personeel. Gelijktijdigheid ontstaat als de meldkamer een beroep wil doen op een eenheid die reeds is ingezet. Inzicht in de kans op gelijktijdigheid is relevant voor de paraatheid. Het zegt namelijk iets over de mate waarin de brandweer erin kan voorzien dat de snelste eenheid ter plaatse komt.
+
+
 **Algemene aandachtpunten**
 * Het gaat hier niet om de gelijktijdigheid van incidenten (vraag) maar om het gelijktijdig willen aanspreken van een eenheid (aanbod). 
 * Van belang is dat alle incidenten die een eenheid bezet houden hiervoor meetellen. Ondanks dat een eenheid bij een prio 2 incident staat is hij in de praktijk niet beschikbaar. 
 * Het telt ook als een eenheid is gealarmeerd en weer wordt afgemeld. De eenheid is immers even bezet en komt niet als suggestie naar voren in GMS.
 * Het systeem wordt gestuurd (bijvoorbeeld door een tactisch officier, of een herbezettingsregel) om een zo goed mogelijke dekking te leveren. Het kan dus wel zo zijn dan na een uur de lege plek van een eenheid wordt opgevuld en er dan geen gelijktijdigheid meer is. 
-* De brandweer kent incidenten van een verschillend eomvang. 
+* De brandweer kent incidenten van een verschillende omvang, het kan dus zijn dat er meerdere eenheden reeds bezig zijn of juist meerder eenheden gevraagd worden. Zo kan er uiteindelijk een flink tragere opkomsttijd ontstaan.  
 
 
 
