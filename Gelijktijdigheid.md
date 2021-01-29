@@ -18,9 +18,15 @@ Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans 
 
 ### Inschatting
 
+***
+
+
 
 
 ### Empirisch
+
+***
+
 "Simpelweg" tellen hoe vaak het voorkomt.
 
 Herleiden uit de GMS registratie. 
@@ -34,10 +40,9 @@ IV-log files.
 
 **Aandachtspunten**
 
-
-
 **Voorbeelden**
-
+Dashboard gelijktijdigheid Guido
+Voorbeeld Nick Flevoland
 
 
 
@@ -45,13 +50,18 @@ IV-log files.
 
 ### Kansberekening
 
+***
+
 
 **Aandachtspunten**
-
 
 **Voorbeelden**
 Voorbeeld HM
 
 
 ### Simulatie
+
+***
+Sim VRF/VRR/Nick
+Artikel Joep
 
