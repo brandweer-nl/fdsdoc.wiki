@@ -5,6 +5,7 @@ Parate eenheden staan klaar om hulp te gaan verlenen. Soms is dit niet het geval
 * Van belang is dat alle incidenten die een eenheid bezet houden hiervoor meetellen. Ondanks dat een eenheid bij een prio 2 incident staat is hij in de praktijk niet beschikbaar. 
 * Het telt ook als een eenheid is gealarmeerd en weer wordt afgemeld. De eenheid is immers even bezet en komt niet als suggestie naar voren in GMS.
 * Het systeem wordt gestuurd (bijvoorbeeld door een tactisch officier, of een herbezettingsregel) om een zo goed mogelijke dekking te leveren. Het kan dus wel zo zijn dan na een uur de lege plek van een eenheid wordt opgevuld en er dan geen gelijktijdigheid meer is. 
+* De brandweer kent incidenten van een verschillend eomvang. 
 
 
 
@@ -26,8 +27,6 @@ Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans 
 ***
 ### Empirisch
 
-
-
 "Simpelweg" tellen hoe vaak het voorkomt.
 
 Herleiden uit de GMS registratie. 
@@ -38,6 +37,17 @@ Hoe vaak is een andere dan de aangewezen eenheid bij een incident omdat de aanwe
 -Welke tijden gebruik je? Van het incident of de eenheid? Wan het originele incident of de tweede?
 
 IV-log files.
+
+Verreweg de meeste veiligheidsregio’s maken (nog) gebruik van kazernevolgordetabellen (KVT) bij het inrichten en uitvoeren van brandweerzorg. Bij het inrichten wordt per voertuigtype en vak, in de regel aan de hand van “snelste eerst”, een volgorde bepaald van waarin voertuigen worden gealarmeerd. Bij het uitvoeren wordt aan de hand van benodigd voertuigtype en desbetreffende KVT het eerst beschikbare voertuig gealarmeerd. Een groot voordeel van deze werkwijze is dat het achteraf makkelijk te achterhalen is wanneer er sprake is geweest van gelijktijdigheid, zonder dat dit expliciet gemeten is.
+Om gerealiseerde gelijktijdigheid inzichtelijk te maken zijn een aantal gegevens benodigd, te weten:
+
+* kazernevolgordetabel (KVT)
+* historisch overzicht van incidenten, *gekoppeld aan*
+* historisch overzicht van ingezette eenheden, *met daarin*
+* overzicht van voertuig statussen
+
+Daarnaast is het van belang te bepalen over welke periode je de gelijktijdigheid wil meten. Van belang hierbij is een niet te kleine periode te kiezen, denk aan periodes van minimaal één jaar.
+
 
 **Aandachtspunten**
 
