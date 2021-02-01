@@ -3,4 +3,4 @@ Een specifiek incident kent een bepaalde opkomsttijd. De tijd die de brandweer n
 * De prestatie in het algemeen. Hoe lang doet de brandweer erover om ter plaatse te komen? Hoe is dat verdeeld in de regio? 
 * De prestatie ten opzicht van het gemaakte plan. Doet de brandweer wat ze heeft beloofd in het dekkingsplan? Daarin zijn immers de prestatie afspraken gemaakt. 
 
-In het [[proces|dekking proces]] van dekking inrichten en uitvoeren worde de eerste vorm gebruikt om te kijken of het dekkingsplan goed genoeg is en de tweede om te kijken of het gelukt is om het dekkingsplan uit te voeren.  
+In het [[proces|proces dekking]] van dekking inrichten en uitvoeren worde de eerste vorm gebruikt om te kijken of het dekkingsplan goed genoeg is en de tweede om te kijken of het gelukt is om het dekkingsplan uit te voeren.  
