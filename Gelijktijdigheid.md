@@ -16,7 +16,7 @@ Gelijktijdigheid beschrijft de gevolgen voor de dekking indien meerdere incident
 
 ## Beschrijving impact gelijktijdigheid
 
-
+![gelijktijdigheid](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid2.png)
 
 Beschrijf in het dekkingsplan dat er onzekerheid bestaat met behulp van de kans op gelijktijdigheid en de omvang ervan. Gelijktijdigheid kan impact hebben op de paraatheid van eenheden. Bij gelijktijdige incidenten is de aangewezen eenheid reeds ingezet bij een ander incident en niet beschikbaar. Schat daarom vooraf de kans op gelijktijdigheid in. De berekening van de kans op gelijktijdigheid kan complex zijn. De regio bepaalt zelf het ambitieniveau.
 
