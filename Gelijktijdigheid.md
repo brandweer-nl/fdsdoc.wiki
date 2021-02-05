@@ -83,7 +83,7 @@ Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in
 
 Invoegen link: Arthurs gelijktijdigheids excel.
 
-Voorbeeld visualisatie gelijktijdigheid op basis van kansberekening. Hier is te zien hoe vaak er een nieuw incident capaciteit vraagt terwijl er reeds capaciteit is ingezet. Dat geeft een beeld bij hoe vaak gelijktijdigheid voorkomt. 
+Voorbeeld visualisatie gelijktijdigheid op basis van kansberekening. Hier is te zien hoe vaak er een nieuw incident capaciteit vraagt terwijl er reeds capaciteit is ingezet. Het resultaat op de rechter as is dan het aantal keer ad hoc behoefte aan tankautospuiten. Dat geeft een beeld bij hoe vaak gelijktijdigheid voorkomt. 
 ![kansberekening gelijktijdigheid almere](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid_almere.png)
 
 
