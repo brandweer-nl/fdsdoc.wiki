@@ -13,3 +13,5 @@ Naast de soort hulp gaat het bij dekking om de tijd waarin de hulp geleverd kan 
 Voor de inrichting en uitvoering wordt het proces van de [["dekkings8"|Proces Dekking]] gebruikt. De plannen voor de inrichting worden per [Veiligheidsregio](https://nl.wikipedia.org/wiki/Veiligheidsregio) eens in de vier jaar vastgesteld in het [[dekkingsplan|Dekkingsplan]].
 
 De brandweer levert een bepaalde dekking [[prestatie|Prestaties]]. De vraag of dekking goed genoeg wordt onder andere beoordeeld met [[normen|Normering]] voor dekking.   
+
+De praktijk van dekking in Nederland is in de loop van de tijd veranderd. Zowel in denken, de prestaties en de normering. Een overzicht is te vinden op de pagina over [[geschiedenis|Geschiedenis Dekking]]. 
