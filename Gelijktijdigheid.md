@@ -63,8 +63,10 @@ Daarnaast is het van belang te bepalen over welke periode je de gelijktijdigheid
 * Welke tijden gebruik je? Van het incident of de eenheid? Wan het originele incident of de tweede?
 
 **Voorbeelden**
-Dashboard gelijktijdigheid Guido
-Voorbeeld Nick Flevoland
+
+Invoegen link: Dashboard gelijktijdigheid Guido
+
+Invoegen link: Voorbeeld Nick Flevoland
 
 
 
@@ -78,7 +80,8 @@ Een andere mogelijkheid betreft het uitdrukken van gelijktijdigheid in kansen in
 **Aandachtspunten**
 
 **Voorbeelden**
-Voorbeeld HM
+
+Invoegen link: Arthurs gelijktijdigheids excel.
 
 Voorbeeld visualisatie gelijktijdigheid op basis van kansberekening. Hier is te zien hoe vaak er een nieuw incident capaciteit vraagt terwijl er reeds capaciteit is ingezet. Dat geeft een beeld bij hoe vaak gelijktijdigheid voorkomt. 
 ![kansberekening gelijktijdigheid almere](https://github.com/brandweer-nl/fdsdoc/blob/main/images/gelijktijdigheid_almere.png)
@@ -90,6 +93,6 @@ Gelijktijdigheid komt relatief weinig voor en kent veel toevalligheid. Wat je ei
 
 
 **Voorbeelden**
-Sim VRF/VRR/Nick
-Artikel Joep
+Invoegen link: Sim VRF/VRR/Nick
+Invoegen link: Artikel Joep /  opzet VAA
 
