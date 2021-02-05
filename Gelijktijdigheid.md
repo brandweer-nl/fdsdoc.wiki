@@ -93,6 +93,8 @@ Gelijktijdigheid komt relatief weinig voor en kent veel toevalligheid. Wat je ei
 
 
 **Voorbeelden**
+
 Invoegen link: Sim VRF/VRR/Nick
+
 Invoegen link: Artikel Joep /  opzet VAA
 
