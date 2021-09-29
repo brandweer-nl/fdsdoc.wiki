@@ -2,7 +2,7 @@ Incidenten zijn gebeurtenissen waar er iets mis gaat. Waar de brandweer betrokke
 
 Om aan veiligheid te werken wordt er vaak gebruik gemaakt van de verwachting dat een incident optreed en welke gevolgen dat heeft, dit noemen we [[Risico]]. Met deze verwachting kunnen we ons beter op het risico voorbereiden. Er kan een beoordeling gemaakt worden of we het erg vinden en welke maatregelen we willen nemen om het risico te vermijden, voorkomen, verminderen en verwerken.   
 
-##Incident types##
+# Incident types
 
 Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer.
 
