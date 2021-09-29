@@ -8,7 +8,7 @@ Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer.
 
 * [[Brand]]
 * [[Bloodsteling aan gevaarlijke stoffen]]
-* [[Beknelling]]
+* [[Botsing en beknelling]]
 * [[Verdrinking]]
 
 
