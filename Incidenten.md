@@ -6,9 +6,9 @@ Om aan veiligheid te werken wordt er vaak gebruik gemaakt van de verwachting dat
 
 Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer.
 
-[[Brand]]
-[[Bloodsteling aan gevaarlijke stoffen]]
-[[Beknelling]]
-[[Verdrinking]]
+* [[Brand]]
+* [[Bloodsteling aan gevaarlijke stoffen]]
+* [[Beknelling]]
+* [[Verdrinking]]
 
 
