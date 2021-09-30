@@ -24,11 +24,11 @@ Op deze pagina worden alle scenario's samengevoegd.
 * Stoken
 * Opzet
 
-### Waarschijnlijkheid
+## Waarschijnlijkheid
 
 De algemene kans op brand in de woningomgeving waar de brandweer bij komt is ongeveer 1 op 1000 per jaar. Dat is opgebouwd uit de activiteiten die thuis plaatsvinden zoals koken, stoken en roken. Daarnaast ook uit elektrische processen en het als dan niet moedwillig aanbrengen van vuur. Het al dan niet uitvoeren van risicovolle activiteiten maakt dus een verschil. Ook zijn de activiteiten anders voor verschillende sociaal economische groepen. Zo heeft een gezin met kinderen meer kans op brand en hebben ouderen minder kans op brand. De kans op een incident bij een functie kwetsbare doelgroep is groter doordat er meer wooneenheden in zitten. Anderzijds is de kans per eenheid kleiner.
 
-#### Kansfactoren
+### Kansfactoren
 De kans op brand in de woonomgeving verschilt voor verschillende huishoudens. 
 
 **Menskenmerken**
@@ -43,7 +43,7 @@ De kans op brand in de woonomgeving verschilt voor verschillende huishoudens.
 
 Omgeving
 
-### Impact
+## Impact
 
 Jaarlijks overlijden er circa 60 mensen als gevolg van brand. Daarnaast zijn er enkele rampen geweest waarbij er groepen mensen komen te overlijden. Brand verwoest tevens (deels) het gebouw en veroorzaakt daarmee materiele schade en verstoort bedrijfsvoering of vitale processen. 
 
@@ -55,7 +55,7 @@ het gevolg gaat via escalatiefactoren. Niet elke brand heeft grote gevolgen maar
 belangrijke basis om hierover te denken is gelegd in het boek Basis voor brandveiligheid van het
 Instituut Fysieke Veiligheid.
 
-#### Escalatiefactoren
+### Escalatiefactoren
 
 
 
