@@ -10,5 +10,20 @@ Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer.
 * [[Bloodsteling aan gevaarlijke stoffen]]
 * [[Botsing en beknelling]]
 * [[Verdrinking]]
+* [[Hartstilstand]]
+* [[Dieren in nood]]
+* [[Liftopsluiting]]
+* [[Wateroverlast]]
+* [[Buitensluiting]]
+
+
+
+
+
+
+
+
+
+
 
 
