@@ -4,8 +4,11 @@ Brand is de ongewenst vuur. Een chemische reactie waarbij een brandstof oxideert
 Brand komt voor in tal van situaties. Een veel gebruikt onderscheid is een duiding van de voornaamste activiteit waar de brand bij ontstaat en/of de context van de brand. Dit noemen we scenario's. Net als bij andere classificaties doet het nooit helemaal recht aan de specifieke situaties maar het het wel om het te ordenen. 
 
 * [[Brand in de woonomgeving]]
+* [[Brand in gebouwen]]
+* [[Buitenbranden]] 
 * [[Brand in de industrieomgeving]]
 * [[Brand in wegvoertuigen]]
 * [[Brand in de natuur]]
+
 
 
