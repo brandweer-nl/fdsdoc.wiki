@@ -2,10 +2,10 @@ Er zijn tal van chemische stoffen die bij vrijkomen een extreem gevaarlijke situ
 
 Een aantal gevaarlijke stoffen komen dermate veel voor dat er vaker incidenten mee zijn. Het gaat dan om; 
  
-* [[Aardgas]]
+* [[Aardgas in de gebouwde omgeving]]
 * [[Koolmonoxide]]
 
-Extremere scenario's staan beschreven op de website www.scenarioboekev.nl.
+Extremere scenario's staan beschreven op de website www.scenarioboekev.nl. Het gaat dan meer om de technologische omgeving zoals industriële processen, tankstations of transport van gevaarlijke stoffen in bulk. 
  
 
 
