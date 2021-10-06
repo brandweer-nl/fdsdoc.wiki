@@ -15,9 +15,11 @@ Onderstaand worden naar maatschappelijk thema's risico's genoemd.
 * [[Brand in de woonomgeving]]
 
 ## Vitale infrastructuur en voorzieningen
+* [[Verstoring havenfunctie]]
 
 ## Technologische omgeving
 * [[Brand in de industrieomgeving]]
+* [[Ongeval met gevaarlijke stoffen]]
 
 ## Verkeer en vervoer
 * [[Brand in wegvervoer]]
