@@ -15,3 +15,5 @@ De brandweer kent een breed werkveld. Om hier een wikipedia van te maken is een 
 * [[Repressie Dekking|Dekking]]
 * Repressie Doctrine
 * Organisatie
+
+![domeinen](20211006 domeinen.png)
