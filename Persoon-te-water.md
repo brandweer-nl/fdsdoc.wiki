@@ -1,11 +1,9 @@
-Er zijn geregeld personen in nood in het water met een dreigende verdrinking. In Nederland zijn er jaarlijks ongeveer 100 verdrinkingen (CBS doodsoorzaken). 
-
-Er zijn verschillende activiteiten waarbij er een persoon in het water in nood terecht kan komen.  
+Er zijn geregeld personen in nood in het water met een dreigende verdrinking. In Nederland zijn er jaarlijks ongeveer 100 verdrinkingen (CBS doodsoorzaken). Er zijn verschillende activiteiten waarbij er een persoon in het water in nood terecht kan komen.  
 
 Water recreatie
--Zwemgebieden
--Zeekust
--Pleziervaart
--Auto ongevallen
--Scheepvaart
+* Zwemgebieden
+* Zeekust
+* Pleziervaart
+
+Scheepvaart
 
