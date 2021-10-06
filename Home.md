@@ -16,4 +16,4 @@ De brandweer kent een breed werkveld. Om hier een wikipedia van te maken is een 
 * Repressie Doctrine
 * Organisatie
 
-![domeinen](https://github.com/brandweer-nl/fdsdoc/blob/main/images/20211006 domeinen.png)
+![domeinen](https://github.com/brandweer-nl/fdsdoc/blob/main/images/20211006_domeinen.png)
