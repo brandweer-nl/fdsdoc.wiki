@@ -4,7 +4,7 @@ Er zijn geregeld personen in nood in het water met een dreigende verdrinking. In
 
 
 Water recreatie
-* Zwemmen
+* [[Zwemmen]]
 * Watersport
 * Pleziervaart
 * IJsrecreatie
