@@ -6,6 +6,7 @@ Onderstaand worden naar maatschappelijk thema's risico's genoemd.
 
 ## Natuurlijke omgeving
 [[Brand in de natuur]]
+[[Persoon te water]]
 
 ## Gebouwde omgeving
 [[Brand in de woonomgeving]]
@@ -17,6 +18,7 @@ Onderstaand worden naar maatschappelijk thema's risico's genoemd.
 
 ## Verkeer en vervoer
 [[Brand in wegvervoer]]
+[[Wegvervoer te water]]
 
 ## Gezondheid
 
