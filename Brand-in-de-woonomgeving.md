@@ -17,12 +17,13 @@ keukenbrand. Dit is per definitie een ongeluk
 bij het koken. Soms met een pan, soms met
 een oven, maar bijna altijd in de keuken.
 
-Op deze pagina worden alle scenario's samengevoegd. 
+Op deze pagina worden alle subscenario's samengevoegd tot dé woningbrand. Er zijn losse pagina's die inzoomen op de subscenario's. 
 
-### Aanleiding
+### Subscenario's
 * Koken
 * Stoken
 * Opzet
+* Apparaten
 
 ## Waarschijnlijkheid
 
@@ -35,13 +36,14 @@ De kans op brand in de woonomgeving verschilt voor verschillende huishoudens.
 * SES
 * Leeftijd bewoners
 * Aantal bewoners
-
+* Activiteiten die men uitvoerd
 
 **Gebouwkenmerken**
-* open haard
+* Open haard
 * Gezamenlijke ruimten als portiek, bergingen, afvalruimte.
 
-Omgeving
+**Omgevingskenmerken**
+
 
 ## Impact
 
@@ -56,8 +58,6 @@ belangrijke basis om hierover te denken is gelegd in het boek Basis voor brandve
 Instituut Fysieke Veiligheid.
 
 ### Escalatiefactoren
-
-
 
 **Menskenmerken**
 * Niet of beperkt mobiel
