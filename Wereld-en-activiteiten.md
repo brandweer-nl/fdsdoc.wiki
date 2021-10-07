@@ -3,19 +3,19 @@ De brandweer kijkt naar wat er mis gaat en probeert dit te vermijden, voorkomen,
 ## Wonen
 Een groot deel van onze tijd spenderen we aan het "wonen". Dat gebeurt in private ruimtes waar we over het algemeen slapen, eten en ontspannen. Hiervoor zijn er tal van gedragingen, spullen en activiteiten, die allemaal ook mis kunnen gaan, soms met gevaar en soms met letsel of schade als gevolg. Er zijn een aantal soorten gevaar. 
 
-[[Brand in de woonomgeving]]
-[[Koolmonoxide in de woonomgeving]]
-[[Aardgas in de woonomgeving]]
+* [[Brand in de woonomgeving]]
+* [[Koolmonoxide in de woonomgeving]]
+* [[Aardgas in de woonomgeving]]
 
 
 ## Werken
 
-[[Brand in de industieomgeving]]
+* [[Brand in de industieomgeving]]
 
 ## Recreatie
 
-[[Brand in de natuur]]
+* [[Brand in de natuur]]
 
 ## Vervoer
 
-[[Brand in wegvervoer]]
+* [[Brand in wegvervoer]]
