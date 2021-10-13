@@ -11,6 +11,7 @@ Een groot deel van onze tijd spenderen we aan het "wonen". Dat gebeurt in privat
 ## Werken
 
 * [[Brand in de industieomgeving]]
+* [[Vrijkomen gevaarlijke stoffen|Bloodsteling aan gevaarlijke stoffen]]
 
 ## Recreatie
 
@@ -20,13 +21,15 @@ Een groot deel van onze tijd spenderen we aan het "wonen". Dat gebeurt in privat
 
 * [[Brand in wegvervoer]]
 * [[Voertuig te water]]
+* [[Vrijkomen gevaarlijke stoffen|Bloodsteling aan gevaarlijke stoffen]]
+
 
 ## In en op het water
 Naar Handboek incidentbestrijding op het water (IFV 2015).
 
 * [[Mens en dier in nood|Verdrinking]]
 * [[Verontreiniging oppervlaktewater]]
-* [[Ongeval met gevaarlijke stoffen nautisch]]
+* [[Ongeval met gevaarlijke stoffen nautisch|Bloodsteling aan gevaarlijke stoffen]]
 * [[Brand en/of explosie nautisch]]
 * [[Ordeverstoring nautisch]]
 * [[Ecologisch incident nautisch]]
