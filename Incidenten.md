@@ -4,17 +4,30 @@ Om aan veiligheid te werken wordt er vaak gebruik gemaakt van de verwachting dat
 
 #### Incident types
 
-Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer.
+Er zijn verschillende type (fysiek) gevaar die relevant zijn voor de brandweer. Ingedeeld naar taakgebieden.
 
+## Brandbestrijding
 * [[Brand]]
-* [[Bloodsteling aan gevaarlijke stoffen]]
+
+## Technische hulpverlening
 * [[Botsing en beknelling]]
+
+## Incidentbestrijding gevaarlijke stoffen
+* [[Bloodsteling aan gevaarlijke stoffen]]
+
+## Waterongevallenbestrijding
 * [[Verdrinking]]
-* [[Hartstilstand]]
+
+## Dienstverlening
 * [[Dieren in nood]]
 * [[Liftopsluiting]]
 * [[Wateroverlast]]
 * [[Buitensluiting]]
+
+## Medische hulpverlening
+* [[Hartstilstand]]
+
+
 
 
 
