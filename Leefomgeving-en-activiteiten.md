@@ -19,12 +19,12 @@ Een groot deel van onze tijd spenderen we aan het "wonen". Dat gebeurt in privat
 ## Vervoer
 
 * [[Brand in wegvervoer]]
-* [[
+* [[Voertuig te water]]
 
 ## In en op het water
 Naar Handboek incidentbestrijding op het water (IFV 2015).
 
-* [Mens en dier in nood[Verdrinking]]
+* [[Mens en dier in nood|Verdrinking]]
 * [[Verontreiniging oppervlaktewater]]
 * [[Ongeval met gevaarlijke stoffen nautisch]]
 * [[Brand en/of explosie nautisch]]
