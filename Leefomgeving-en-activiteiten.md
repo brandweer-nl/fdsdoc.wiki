@@ -5,9 +5,9 @@ Een groot deel van onze tijd spenderen we aan het "wonen". Dat gebeurt in privat
 
 ### Ontwikkelingen
 Het wonen en de woning veranderen door de tijd. Zo zijn wonen en werken in de loop van de tijd uit elkaar gegroeid en zijn huizen niet meer van hout maar van steen.
-*Er wonen steeds minder mensen in een woning. 
-*Er zijn veel meer apparaten in woningen gekomen.
-*Met de energietransitie komen er andere energiedragers in de woning en gaat de woning energie produceren. 
+* Er wonen steeds minder mensen in een woning. 
+* Er zijn veel meer apparaten in woningen gekomen.
+* Met de energietransitie komen er andere energiedragers in de woning en gaat de woning energie produceren. 
 
 ### Risico
 
