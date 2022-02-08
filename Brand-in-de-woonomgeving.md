@@ -34,7 +34,7 @@ De kans op brand in de woonomgeving verschilt voor verschillende huishoudens.
 
 **Menskenmerken**
 * SES
-* Leeftijd bewoners
+* [[Leeftijd]]
 * Aantal bewoners
 * Activiteiten die men uitvoerd
 
