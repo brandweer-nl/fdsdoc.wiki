@@ -9,7 +9,7 @@ De brandweer hanteert het principe van elke seconde telt. Het stelsel van brandw
 
 [[Beschikbaarheid|Beschikbaarheid]] is de mate waarin de brandweer voldoende (gekwalificeerd) personeel en werkend materieel beschikbaar heeft om daadwerkelijk naar een incident uit te rukken en deze te bestrijden. Bijvoorbeeld: als er onvoldoende vrijwilligers zijn om uit te rukken met een eenheid of als een voertuig in onderhoud is en een vervangend voertuig ontbreekt. In dit geval zijn respectievelijk de mensen en de middelen niet paraat.
 
-[[gelijktijdigheid|Gelijktijdigheid]] ontstaat als de meldkamer een beroep wil doen op een eenheid die reeds is ingezet. De eenheid is dus wel beschikbaar maar reeds met een ander incident bezig. Omdat er niet zo vaak een incident is komt dit niet zo heel vaak voor. Naarmate een [[verzorgingsgebied|Verzorgingsgebied]] meer incidenten heeft (zie ook [[werkdruk|Werkdruk]]) hoe vaker dit voorkomt. 
+[[Gelijktijdigheid|Gelijktijdigheid]] ontstaat als de meldkamer een beroep wil doen op een eenheid die reeds is ingezet. De eenheid is dus wel beschikbaar maar reeds met een ander incident bezig. Omdat er niet zo vaak een incident is komt dit niet zo heel vaak voor. Naarmate een [[verzorgingsgebied|Verzorgingsgebied]] meer incidenten heeft (zie ook [[werkdruk|Werkdruk]]) hoe vaker dit voorkomt. 
 
 ## Paraatheid in het dekkingsplan
 
